@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Deep Learning I — Neural Networks · Exam Prep</title>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="stylesheet" href="assets/style.css" />
+</head>
+<body>
+
+<header class="topbar">
+  <div class="brand" id="goHome">
+    <span class="logo">◆</span>
+    <div>
+      <strong>Deep Learning I — Neural Networks</strong>
+      <small>Exam Prep · Notes &amp; Practice Quiz</small>
+    </div>
+  </div>
+  <nav class="tabs">
+    <button class="tab" data-view="home">Home</button>
+    <button class="tab" data-view="notes">Notes</button>
+    <button class="tab" data-view="quiz">Quiz</button>
+    <button class="tab" data-view="matching">Matching</button>
+    <button class="tab" data-view="coding">Coding</button>
+  </nav>
+  <div class="topbar-actions">
+    <button id="themeToggle" class="icon-btn" data-tip="Switch to dark mode">☾</button>
+  </div>
+</header>
+
+<!-- HOME -->
+<main id="view-home" class="view">
+  <section class="hero">
+    <h1>Last-minute prep, sorted.</h1>
+    <p>Everything from the 8-week course condensed into focused notes plus a self-marking quiz built from the
+       previous online assessment and the lecture handouts. Pick a topic to revise, or jump straight into practice.</p>
+    <div class="hero-cta">
+      <button class="btn primary" data-view="quiz">Start the Quiz →</button>
+      <button class="btn ghost" data-view="notes">Browse Notes</button>
+    </div>
+    <div class="hero-stats" id="heroStats"></div>
+  </section>
+  <section class="home-grid" id="homeGrid"></section>
+</main>
+
+<!-- NOTES -->
+<main id="view-notes" class="view hidden">
+  <div class="notes-layout">
+    <aside class="sidebar" id="notesSidebar"></aside>
+    <article class="note-content" id="noteContent"></article>
+  </div>
+</main>
+
+<!-- QUIZ -->
+<main id="view-quiz" class="view hidden">
+  <div class="quiz-head">
+    <div>
+      <h1>Practice Quiz</h1>
+      <p class="muted">Pick an option (or several for “Select all”), then check your answer for instant feedback and an explanation.</p>
+    </div>
+    <div class="scorecard" id="scorecard"></div>
+  </div>
+  <div class="quiz-filters" id="quizFilters"></div>
+  <div class="progress-panel" id="quizProgress"></div>
+  <div class="quiz-list" id="quizList"></div>
+</main>
+
+<!-- MATCHING -->
+<main id="view-matching" class="view hidden">
+  <div class="quiz-head">
+    <div>
+      <h1>Matching Questions</h1>
+      <p class="muted">Pick a match for each item from the dropdown, then check. <b>Single match</b> = each option used once; <b>multiple match</b> = options (categories) repeat.</p>
+    </div>
+    <div class="scorecard" id="matchScore"></div>
+  </div>
+  <div class="quiz-list" id="matchList"></div>
+</main>
+
+<!-- CODING -->
+<main id="view-coding" class="view hidden">
+  <div class="quiz-head">
+    <div>
+      <h1>Coding Questions</h1>
+      <p class="muted">Read the prompt, work out the answer on paper, then reveal the model solution and explanation.</p>
+    </div>
+  </div>
+  <div class="quiz-list" id="codeList"></div>
+</main>
+
+<footer class="foot">
+  <span>Built from lecture handouts &amp; Online Assessment 1 · Deep Learning I: Neural Networks</span>
+  <span class="muted">Tip: ★ marks questions seen on the previous assessment.</span>
+  <span class="made-by">🦇 Made to pass — by <strong>Ankur</strong></span>
+</footer>
+
+<script src="data/notes.js"></script>
+<script src="data/quiz.js"></script>
+<script src="data/matching.js"></script>
+<script src="data/coding.js"></script>
+<script src="assets/app.js"></script>
+</body>
+</html>
